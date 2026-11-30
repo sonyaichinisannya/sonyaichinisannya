@@ -51,4 +51,22 @@ a bit of a vent :: I'm a very lonely person. I often fantasize about having a bi
 but...this is far too good to be actually tru. guys if you have a group like that and need a 'Knuckles' for the group PLEASE please with a cherry on top I hope I find y'all bruh. OH right this shi happened. we had viruses on our computer, baba took it to repair, came back with the f*ckin Win7 installed instead of our crisp Win 10 and now I can't play Roblox or anything (not to mention gov banned Roblox in Egypt)
 bruh.
 
+@ : Directory
+
+ALLL of my social medias!!! excpet telegram cuz i was hacked and lost access: 
+
+yt \\\ https://youtube.com/@n0tr3allys0nya?si=IuF3eR1vO2RX0J8W
+
+pin \\\ https://pin.it/4effj1125
+
+tt \\\ https://www.tiktok.com/@n0tr3allys0nya?is_from_webapp=1&sender_device=pc
+
+sc \\\ https://on.soundcloud.com/W7z6Ikvnm2V7I0PIqy
+
+gaiaonl \\\ https://www.gaiaonline.com/r/51700404
+
+inst \\\ https://www.instagram.com/sonyanetsundere/
+
+art fight \\\ https://artfight.net/~knuckleheaded_
+
 </div>
