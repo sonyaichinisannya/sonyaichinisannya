@@ -24,6 +24,7 @@ basic dni applies. don't be racist, xenophobic, ableist, bigot in general. if yo
 i'm an introvert. I might come off as ignorant or harsh, but i don't mean it at all. im also bad with wordsm i mean, i struggle to comfort. i don't wanna go into the fake positive territory like saying 'its ok' 'everything is gonna be ok' but i am present during venting and i assure im reading your messages. im just better with comfort irl.
 please bear with me, i'm hotheaded and often act on impulse. give me some time to cool off if i seem angry. (For, thats why i kin knuckles.) I guess i often become uninterested or lazy. don't drag me into dramas. I CAN BITE. <img width="19" height="19" alt="DEE9580-D-5337-4681-850-A-5-B1-E8776-AAAA" src="https://github.com/user-attachments/assets/b5658c86-d735-44bd-b75f-edcd8fa1cdd1" />
 
+^ i've been going through some tough stuff lately. Please don't take my words too seriously, i might be extra angry/hotheaded for now. i'm very tired and struggling. Like, serious mental problems with distress. I might yell at you or act sarcastic (unless close friend).
 
 <img width="50" height="50" alt="red" src="https://github.com/user-attachments/assets/f39f251b-fd43-4d0d-8696-69389a77b8ea" />
 
@@ -50,6 +51,11 @@ a bit of a vent :: I'm a very lonely person. I often fantasize about having a bi
 
 but...this is far too good to be actually tru. guys if you have a group like that and need a 'Knuckles' for the group PLEASE please with a cherry on top I hope I find y'all bruh. OH right this shi happened. we had viruses on our computer, baba took it to repair, came back with the f*ckin Win7 installed instead of our crisp Win 10 and now I can't play Roblox or anything (not to mention gov banned Roblox in Egypt)
 bruh.
+
+kin list ::
+
+‿̩͙⊱༒︎༻ <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/37069a92-d559-47be-abff-bb346f1ba8e1" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/c06c2fd4-d28e-45e5-8c1f-64183aafb23e" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/55e6dd1f-f07f-42a4-8c0c-61cee62a1dd0" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/168b736f-ccd3-4cd2-b35b-c29eb289b8b3" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/ab67416f-e15a-4922-8213-6c91bd630cad" />
+༺༒︎⊰‿̩͙
 
 @ : Directory
 
