@@ -24,13 +24,9 @@ basic dni applies. don't be racist, xenophobic, ableist, bigot in general. if yo
 i'm an introvert. I might come off as ignorant or harsh, but i don't mean it at all. im also bad with wordsm i mean, i struggle to comfort. i don't wanna go into the fake positive territory like saying 'its ok' 'everything is gonna be ok' but i am present during venting and i assure im reading your messages. im just better with comfort irl.
 please bear with me, i'm hotheaded and often act on impulse. give me some time to cool off if i seem angry. (For, thats why i kin knuckles.) I guess i often become uninterested or lazy. don't drag me into dramas. I CAN BITE. <img width="19" height="19" alt="DEE9580-D-5337-4681-850-A-5-B1-E8776-AAAA" src="https://github.com/user-attachments/assets/b5658c86-d735-44bd-b75f-edcd8fa1cdd1" />
 
-^ i've been going through some tough stuff lately. Please don't take my words too seriously, i might be extra angry/hotheaded for now. i'm very tired and struggling. Like, serious mental problems with distress. I might yell at you or act sarcastic (unless close friend).
+^ i've been going through very tough stuff lately. Please don't take my words too seriously, i might be extra angry/hotheaded for now. i'm very tired and struggling. Like, serious mental problems with distress. I might yell at you or act sarcastic. My friend left me and i'm pretty self destructive for now. IWEC. 
 
 <img width="50" height="50" alt="red" src="https://github.com/user-attachments/assets/f39f251b-fd43-4d0d-8696-69389a77b8ea" />
-
-
-I ship my oc with knuckles, which means i could get a bit petty about other ships like sonknux, knuxadow, or other ocxknuckles ships.
-in the most respectful way possible, sonknux and knuxadow are tied to trauma, so be careful ok? if you shove those in my face, I'm hiding you. or worse, I could start insulting you.
 
 can i be known as knuckles of the pony town sonic zone now please id really like to grr <img width="20" height="20" alt="knuckles-jollyrancher" src="https://github.com/user-attachments/assets/e8e2225e-a8f7-4c8c-95db-b5772139ee58" />
 
@@ -54,12 +50,9 @@ bruh.
 
 kin list ::
 
-‿̩͙⊱༒︎༻ <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/37069a92-d559-47be-abff-bb346f1ba8e1" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/c06c2fd4-d28e-45e5-8c1f-64183aafb23e" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/55e6dd1f-f07f-42a4-8c0c-61cee62a1dd0" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/168b736f-ccd3-4cd2-b35b-c29eb289b8b3" /> | <img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/ab67416f-e15a-4922-8213-6c91bd630cad" />
-༺༒︎⊰‿̩͙
+‿̩͙⊱༒︎༻ <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/37069a92-d559-47be-abff-bb346f1ba8e1" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/c06c2fd4-d28e-45e5-8c1f-64183aafb23e" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/55e6dd1f-f07f-42a4-8c0c-61cee62a1dd0" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/168b736f-ccd3-4cd2-b35b-c29eb289b8b3" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/ab67416f-e15a-4922-8213-6c91bd630cad" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/048b7836-7514-41d2-bd9f-dddaa48fc9f1" /> ༺༒︎⊰‿̩͙
 
 @ : Directory
-
-ALLL of my social medias!!! excpet telegram cuz i was hacked and lost access: 
 
 yt \\\ https://youtube.com/@n0tr3allys0nya?si=IuF3eR1vO2RX0J8W
 
