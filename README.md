@@ -52,6 +52,8 @@ kin list ::
 
 ‿̩͙⊱༒︎༻ <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/37069a92-d559-47be-abff-bb346f1ba8e1" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/c06c2fd4-d28e-45e5-8c1f-64183aafb23e" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/55e6dd1f-f07f-42a4-8c0c-61cee62a1dd0" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/168b736f-ccd3-4cd2-b35b-c29eb289b8b3" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/ab67416f-e15a-4922-8213-6c91bd630cad" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/048b7836-7514-41d2-bd9f-dddaa48fc9f1" /> ༺༒︎⊰‿̩͙
 
+Kindoubles STRICTLY dni. Especially Knuckles kins.
+
 @ : Directory
 
 yt \\\ https://youtube.com/@n0tr3allys0nya?si=IuF3eR1vO2RX0J8W
