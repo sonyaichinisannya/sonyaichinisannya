@@ -9,7 +9,7 @@
   
 ![](https://komarev.com/ghpvc/?username=sonyaichinisannya&label=chao&color=b9cdab)
 
-sophia / safeya . nyx . sia . saff . knux
+sophia / safeya . nyx . sia . saff . knux . sonya / sonyx
 
 dec 31 - bday | istp-t <img width="40" height="40" alt="26803d8982a7f3ae38070dd8657f9674" src="https://github.com/user-attachments/assets/76cc91cd-a3b1-4747-9c8e-a7653951a378" /> | 9w8 | ttype 9-6-4 | trad and digi artist
 
