@@ -51,7 +51,7 @@ kin list ::
 
 Kindoubles STRICTLY dni. Especially Knuckles kins.
 
-@ : Directory
+d i r e c t o r y
 
 yt \\\ https://youtube.com/@n0tr3allys0nya?si=IuF3eR1vO2RX0J8W
 
@@ -66,5 +66,10 @@ gaiaonl \\\ https://www.gaiaonline.com/r/51700404
 inst \\\ https://www.instagram.com/sonyanetsundere/
 
 art fight \\\ https://artfight.net/~knuckleheaded_
+
+くるったおれはかげろうだ
+ゆううつさにうたうよ㆑デイ
+<img width="40" height="40" alt="906217d66b989d7b5061f03c1ec26532" src="https://github.com/user-attachments/assets/39236bcb-fc94-4b04-ade8-d13a41c62277" />
+
 
 </div>
