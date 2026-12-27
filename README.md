@@ -11,7 +11,7 @@
 
 sophia / safeya . nyx . sia . saff . knux . sonya / sonyx
 
-dec 31 - bday | istp-t <img width="40" height="40" alt="26803d8982a7f3ae38070dd8657f9674" src="https://github.com/user-attachments/assets/76cc91cd-a3b1-4747-9c8e-a7653951a378" /> | 9w8 | ttype 9-6-4 | trad and digi artist
+dec 31 - bday (no, im not excited at all) | istp-t <img width="40" height="40" alt="26803d8982a7f3ae38070dd8657f9674" src="https://github.com/user-attachments/assets/76cc91cd-a3b1-4747-9c8e-a7653951a378" /> | 9w8 | ttype 9-6-4 | trad and digi artist
 
 i'm half russian and egyptian. <img width="40" height="29" alt="423105ljta5cuyci" src="https://github.com/user-attachments/assets/4e3fcfb4-7a49-4caf-a331-3fc6226bd15d" />
 
