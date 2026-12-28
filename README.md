@@ -18,7 +18,7 @@ i'm half russian and egyptian. <img width="40" height="29" alt="423105ljta5cuyci
 I'm a minor. don't be weird. I only see my friends as family figures. if someone is much older, then that's legit big sibling figure.
 basic dni applies. don't be racist, xenophobic, ableist, bigot in general. if you're a creep like a pedo, I won't hesitate to block.
 
-<img width="386" height="56" alt="d9c191b-479b3e23-3c13-4f76-aeb1-053e1a61744e" src="https://github.com/user-attachments/assets/e5dff514-2390-4ceb-aef1-c2b90721a767" />
+<img width="380" height="300" alt="image" src="https://github.com/user-attachments/assets/9ddbc21d-c48c-4a81-86de-909bba7a760f" />
 
 i'm an introvert. I might come off as ignorant or harsh, but i don't mean it at all. im also bad with wordsm i mean, i struggle to comfort. i don't wanna go into the fake positive territory like saying 'its ok' 'everything is gonna be ok' but i am present during venting and i assure im reading your messages. im just better with comfort irl.
 please bear with me, i'm hotheaded and often act on impulse. give me some time to cool off if i seem angry. (For, thats why i kin knuckles.) I guess i often become uninterested or lazy. don't drag me into dramas. I CAN BITE. <img width="19" height="19" alt="DEE9580-D-5337-4681-850-A-5-B1-E8776-AAAA" src="https://github.com/user-attachments/assets/b5658c86-d735-44bd-b75f-edcd8fa1cdd1" /> 
