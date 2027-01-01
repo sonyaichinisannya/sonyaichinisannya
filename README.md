@@ -11,20 +11,26 @@
 
 sophia / safeya . nyx . sia . saff . knux . sonya / sonyx
 
-14 y.o | istp-t <img width="40" height="40" alt="26803d8982a7f3ae38070dd8657f9674" src="https://github.com/user-attachments/assets/76cc91cd-a3b1-4747-9c8e-a7653951a378" /> | 9w8 | ttype 9-6-4 | trad and digi artist
+14 y.o artist
 
 languages :: russian | english | a bit of japanese <img width="40" height="29" alt="423105ljta5cuyci" src="https://github.com/user-attachments/assets/4e3fcfb4-7a49-4caf-a331-3fc6226bd15d" />
 
 <img width="468" height="60" alt="banner-egyptian-gal" src="https://github.com/user-attachments/assets/3751eaa6-aede-40f6-8e16-737063201340" />
 
-
-I'm a minor. don't be weird. I only see my friends as family figures. if someone is much older, then that's legit big sibling figure.
-basic dni applies. don't be racist, xenophobic, ableist, bigot in general. if you're a creep like a pedo, I won't hesitate to block.
+<details>
+  <summary>dni</summary>
+  people over the age of 20 (unless i already befriended you)
+  
+  hypersensitive people
+</details>
 
 <img width="380" height="300" alt="image" src="https://github.com/user-attachments/assets/9ddbc21d-c48c-4a81-86de-909bba7a760f" />
 
+<details>
+  <summary>personality</summary>
 i'm an introvert. I might come off as ignorant or harsh, but i don't mean it at all. im also bad with wordsm i mean, i struggle to comfort. i don't wanna go into the fake positive territory like saying 'its ok' 'everything is gonna be ok' but i am present during venting and i assure im reading your messages. im just better with comfort irl.
-please bear with me, i'm hotheaded and often act on impulse. give me some time to cool off if i seem angry. (For, thats why i kin knuckles.) I guess i often become uninterested or lazy. don't drag me into dramas. I CAN BITE. <img width="19" height="19" alt="DEE9580-D-5337-4681-850-A-5-B1-E8776-AAAA" src="https://github.com/user-attachments/assets/b5658c86-d735-44bd-b75f-edcd8fa1cdd1" /> 
+please bear with me, i'm hotheaded and often act on impulse. give me some time to cool off if i seem angry. (For, thats why i kin knuckles.) I guess i often become uninterested or lazy. 
+</details>
 
 <img width="50" height="50" alt="red" src="https://github.com/user-attachments/assets/f39f251b-fd43-4d0d-8696-69389a77b8ea" />
 
