@@ -13,7 +13,10 @@ sophia / safeya . nyx . sia . saff . knux . sonya / sonyx
 
 14 y.o | istp-t <img width="40" height="40" alt="26803d8982a7f3ae38070dd8657f9674" src="https://github.com/user-attachments/assets/76cc91cd-a3b1-4747-9c8e-a7653951a378" /> | 9w8 | ttype 9-6-4 | trad and digi artist
 
-i'm half russian and egyptian. <img width="40" height="29" alt="423105ljta5cuyci" src="https://github.com/user-attachments/assets/4e3fcfb4-7a49-4caf-a331-3fc6226bd15d" />
+languages :: russian | english | a bit of japanese <img width="40" height="29" alt="423105ljta5cuyci" src="https://github.com/user-attachments/assets/4e3fcfb4-7a49-4caf-a331-3fc6226bd15d" />
+
+<img width="468" height="60" alt="banner-egyptian-gal" src="https://github.com/user-attachments/assets/3751eaa6-aede-40f6-8e16-737063201340" />
+
 
 I'm a minor. don't be weird. I only see my friends as family figures. if someone is much older, then that's legit big sibling figure.
 basic dni applies. don't be racist, xenophobic, ableist, bigot in general. if you're a creep like a pedo, I won't hesitate to block.
@@ -49,9 +52,7 @@ kin list ::
 
 ‿̩͙⊱༒︎༻ <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/37069a92-d559-47be-abff-bb346f1ba8e1" /> | <img width="70" height="70" alt="72460ba172182a33d04e672dae1ccc51" src="https://github.com/user-attachments/assets/67608b5a-1b20-4735-b5cc-c3b7a960d630" /> |<img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/c06c2fd4-d28e-45e5-8c1f-64183aafb23e" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/55e6dd1f-f07f-42a4-8c0c-61cee62a1dd0" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/168b736f-ccd3-4cd2-b35b-c29eb289b8b3" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/ab67416f-e15a-4922-8213-6c91bd630cad" /> | <img width="70" height="70" alt="image" src="https://github.com/user-attachments/assets/048b7836-7514-41d2-bd9f-dddaa48fc9f1" /> | <img width="70" height="70" alt="e99c6eb029d1a3a4c6552fcab7d2ea86" src="https://github.com/user-attachments/assets/8f01fe09-f2db-4e51-b8d0-d2ad357b97e2" /> ༺༒︎⊰‿̩͙
 
-Kindoubles STRICTLY dni. Especially Knuckles kins.
-
-<img width="373" height="40" alt="image" src="https://github.com/user-attachments/assets/6c70661b-c55e-46bb-9b8e-847aaa5d2851" />
+<img width="473" height="50" alt="image" src="https://github.com/user-attachments/assets/6c70661b-c55e-46bb-9b8e-847aaa5d2851" />
 
 THANK YOU, @pt-fashion !
 
