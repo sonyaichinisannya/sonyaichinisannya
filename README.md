@@ -51,6 +51,10 @@ kin list ::
 
 Kindoubles STRICTLY dni. Especially Knuckles kins.
 
+<img width="373" height="40" alt="image" src="https://github.com/user-attachments/assets/6c70661b-c55e-46bb-9b8e-847aaa5d2851" />
+
+THANK YOU, @pt-fashion !
+
 d i r e c t o r y
 
 yt \\\ https://youtube.com/@n0tr3allys0nya?si=IuF3eR1vO2RX0J8W
